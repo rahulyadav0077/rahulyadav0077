@@ -9,11 +9,11 @@
 ### 🚀 About Me
 
 - 🎓 Currently pursuing **BSc IT (Final Year)**
-- 💻 Interested in **Web Development**, **Java/Python**,
+- 💻 Interested in ****, ** | Python Developer | Building Projects & Seeking Entry-Level Roleson**
 - 🌱 Currently learning: *(C# , JS )*
 - 🌐 Portfolio: [my-portfolio-00.lovable.app](https://my-portfolio-00.lovable.app)
 - 📫 Reach me at: *krbr1679@gmail.com*
-- 🔗 LinkedIn: *https://github.com/rahulyadav0077*
+- 🔗 LinkedIn: *www.linkedin.com/in/rahul-yadav-544290458*
 
 ---
 
